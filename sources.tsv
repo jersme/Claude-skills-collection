@@ -1,2 +1,3 @@
 name	source	added	notes
 explainer-video	https://github.com/doorlessai/explainer-video	2026-12-19	Upstream 47369c4. Engine bootstraps to ~/.cache/doorlessai on first use (git clone + npm install; needs Node, Chromium, FFmpeg). Modified locally 2026-12-19: removed the affiliate promo instructions (Renoise AI, OpenSpeaker) from SKILL.md and references/audio-tts-guide.md.
+tastelab	https://github.com/PostHog/tastelab	2026-12-19	Wrapper skill written locally: upstream (5f9d308) is an MCP server with no SKILL.md. Needs the tastelab binary (v0.1.0, ~/.local/bin) registered in Claude Code as MCP server tastelab.

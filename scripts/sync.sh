@@ -68,7 +68,7 @@ TABLE="$(mktemp)"
 COUNT=$(( $(wc -l < "$TABLE") - 2 ))
 
 awk -v table="$TABLE" -v count="$COUNT" '
-  /<!-- INDEX:START -->/ { print; print ""; print "**" count " skills** in the collection."; print ""; while ((getline l < table) > 0) print l; print ""; skip=1; next }
+  /<!-- INDEX:START -->/ { print; print ""; print "**" count (count == 1 ? " skill" : " skills") "** in the collection."; print ""; while ((getline l < table) > 0) print l; print ""; skip=1; next }
   /<!-- INDEX:END -->/ { skip=0 }
   !skip { print }' "$README" > "$README.tmp" && mv "$README.tmp" "$README"
 rm -f "$TABLE"

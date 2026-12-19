@@ -23,10 +23,11 @@ Skills for the Claude desktop and web app are uploaded separately as a zipped fo
 
 <!-- INDEX:START -->
 
-**1 skills** in the collection.
+**2 skills** in the collection.
 
 | Skill | What it does | Source | Added | Notes |
 |---|---|---|---|---|
 | [`explainer-video`](skills/explainer-video/SKILL.md) | Replicate the visual styles of 100+ iconic YouTube 3D & animation channels including Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO, Branch Education, OverSimplified, TED-Ed, Hoog and MetaBallStudios in pure Three.js and Canvas code at $0 AI generation cost. Choose from 132 deterministic templates across 8 categories, including 32 developer 3D launch styles, CLI demos and Shorts. Use for youtube-animation, 3d-explainer videos, faceless documentaries, motion graphics, maps, SaaS product launches and open-source project reels. Render 1080p MP4 in 16:9 or 9:16 with neural TTS, captions, Foley, -14 LUFS mastering and automated dual-aspect readcheck QA. | [link](https://github.com/doorlessai/explainer-video) | 2026-12-19 | Upstream 47369c4. Engine bootstraps to ~/.cache/doorlessai on first use (git clone + npm install; needs Node, Chromium, FFmpeg). Modified locally 2026-12-19: removed the affiliate promo instructions (Renoise AI, OpenSpeaker) from SKILL.md and references/audio-tts-guide.md. |
+| [`tastelab`](skills/tastelab/SKILL.md) | Settle visual direction, motion and interface copy with the user in their browser before writing production UI code, using the TasteLab MCP server (PostHog/tastelab). Use when starting a new page, flow, component, animation or piece of UI copy where the look, feel or wording is still open, when the user asks to see options or compare variants first, or when they mention TasteLab or a taste round. Needs the tastelab MCP server; this skill covers setup when it is missing. | [link](https://github.com/PostHog/tastelab) | 2026-12-19 | Wrapper skill written locally: upstream (5f9d308) is an MCP server with no SKILL.md. Needs the tastelab binary (v0.1.0, ~/.local/bin) registered in Claude Code as MCP server tastelab. |
 
 <!-- INDEX:END -->
