@@ -165,6 +165,6 @@ When you quote a fact to the user, cite its provenance so they can check the sou
 
 ## Setup
 
-- Install: `cargo install --git https://github.com/gogoymh/ontology-anything`
+- Install: `cargo install --git https://github.com/gogoymh/ontology-anything ontology-anything`
 - Model calls need `OPENROUTER_API_KEY`. Video needs `ffmpeg` on `PATH`.
 - For many files or a long-running service, `ontology-anything serve` starts the HTTP (:8080) and gRPC (:50051) API.
