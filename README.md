@@ -1,0 +1,32 @@
+# Claude Skills Collection
+
+Personal collection of Claude skills gathered from across the internet, installed locally into Claude Code and versioned on GitHub.
+
+## How it works
+
+* Every skill lives in its own folder under `skills/<skill-name>/` with a `SKILL.md` at its root.
+* `sources.tsv` records where each skill came from, when it was added, and any notes (tab separated: `name`, `source`, `added`, `notes`).
+* `scripts/sync.sh` does three things in one run:
+  1. Symlinks every skill into `~/.claude/skills/`, so Claude Code picks it up and edits here flow straight through.
+  2. Rebuilds the index below from each `SKILL.md` frontmatter plus `sources.tsv`.
+  3. Commits and pushes to `github.com/jersme/Claude-skills-collection` under the `jersme` account.
+
+## Adding a skill
+
+1. Drop the skill folder into `skills/` (folder name equals the skill `name` in its frontmatter).
+2. Add a line to `sources.tsv` with the source URL and date.
+3. Run `scripts/sync.sh "Add <skill-name>"`.
+
+Skills for the Claude desktop and web app are uploaded separately as a zipped folder via Settings, Capabilities, Skills.
+
+## Index
+
+<!-- INDEX:START -->
+
+**1 skills** in the collection.
+
+| Skill | What it does | Source | Added | Notes |
+|---|---|---|---|---|
+| [`explainer-video`](skills/explainer-video/SKILL.md) | Replicate the visual styles of 100+ iconic YouTube 3D & animation channels including Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO, Branch Education, OverSimplified, TED-Ed, Hoog and MetaBallStudios in pure Three.js and Canvas code at $0 AI generation cost. Choose from 132 deterministic templates across 8 categories, including 32 developer 3D launch styles, CLI demos and Shorts. Use for youtube-animation, 3d-explainer videos, faceless documentaries, motion graphics, maps, SaaS product launches and open-source project reels. Render 1080p MP4 in 16:9 or 9:16 with neural TTS, captions, Foley, -14 LUFS mastering and automated dual-aspect readcheck QA. | [link](https://github.com/doorlessai/explainer-video) | 2026-12-19 | Upstream 47369c4. Engine bootstraps to ~/.cache/doorlessai on first use (git clone + npm install; needs Node, Chromium, FFmpeg). Contains affiliate promo instructions (Renoise AI, OpenSpeaker). |
+
+<!-- INDEX:END -->
